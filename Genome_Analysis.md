@@ -1,0 +1,52 @@
+
+REPOSITORY FOR THE COURSE GENOME ANALYSIS (1MB462)2019.
+
+# Project Plan
+
+**Aim of the Project.**
+
+The basic aim of the Project is to carry out the research on paper  Zhang et al ( https://www.ncbi.nlm.nih.gov/pubmed/29162049) and reproduce the results.
+
+what answers the research aims to provide .
+
+1.Which genes mainly contribute to grow of bacteria E.faecium in human serum?
+2.In order develop novel anti-infectious treatment of E.faecium in blood stream what genes serves as target for?
+
+## Methods and Techniques.
+
+What steps will be performed for analysis to get the final answers of the questions and what would the sequence of 
+analysis performed.
+
+In order to carry out the research I will follow the same workflow as done by the researcher of paper by using the metadata provided.The tools used might be alternates with respect to availability.
+The basic flow of work is given as follows.
+
+### # BASIC ANALYSIS.
+
+1. Preprocessing
+1. Genome Assembly.
+1. Annotation.
+1. Alignment and Synteny
+1. Expression Analysis
+
+### # EXTRA ANALYSIS 
+1. Genome assembly of illumination reads together with Nanopore(Minion/Spades)
+1. Assembly Evaluation with Mummerplot.
+1. Plasmid identification.
+1. Annotation with EggNoGMap.
+
+### TOOLS USED
+GENOME ASSEMBLY
+Celera(Canu) for long reads.
+Spades(for short and long reads)
+GENOME ASSEMBLY CORRECTION
+Bwa
+bam samtools
+Pilon
+### ASSEMBLY EVALUTION
+Quast
+Mummerplot
+### ANNOTATION
+Prokka
+### SYNTENY AND ALIGNMENT
+blast 
+Artemis/ACT
