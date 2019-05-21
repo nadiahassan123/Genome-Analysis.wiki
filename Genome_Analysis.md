@@ -9,8 +9,8 @@ The basic aim of the Project is to carry out the research on paper  Zhang et al 
 
 what answers the research aims to provide .
 
-1.Which genes mainly contribute to grow of bacteria E.faecium in human serum?
-2.In order develop novel anti-infectious treatment of E.faecium in blood stream what genes serves as target for?
+1. Which genes mainly contribute to grow of bacteria E.faecium in human serum?
+1. In order develop novel anti-infectious treatment of E.faecium in blood stream what genes serves as target for?
 
 ## Methods and Techniques.
 
@@ -36,17 +36,17 @@ The basic flow of work is given as follows.
 
 ### TOOLS USED
 GENOME ASSEMBLY
-Celera(Canu) for long reads.
-Spades(for short and long reads)
+1. Celera(Canu) for long reads.
+1. Spades(for short and long reads)
 GENOME ASSEMBLY CORRECTION
-Bwa
-bam samtools
-Pilon
+1. Bwa
+1. bam samtools
+1. Pilon
 ### ASSEMBLY EVALUTION
 Quast
 Mummerplot
 ### ANNOTATION
 Prokka
 ### SYNTENY AND ALIGNMENT
-blast 
-Artemis/ACT
+1. blast 
+1. Artemis/ACT
