@@ -50,6 +50,10 @@ java -Xmx16G -jar /sw/apps/bioinfo/Pilon/1.22/rackham/pilon-1.22.jar \
 --genome /home/nadia/efaecium-pacbio2/efaecium.contigs.fasta \
 --bam /home/nadia/aln-pb.sorted.bam
 
+> 
+***
+
+
 
 
 ## Assembly Evaluation By Quast.
