@@ -43,11 +43,20 @@ GENOME ASSEMBLY CORRECTION
 1. bam samtools
 1. Pilon
 ### ASSEMBLY EVALUTION
-Quast
-Mummer-plot
+1. Quast
+1. Mummer-plot
 ### ANNOTATION
 Prokka
 ### SYNTENY AND ALIGNMENT
 1. blast 
 1. Artemis/ACT
 
+# TRANSCRIPTOMICS
+## Rna Pre-preocessing (Trimming of untrimmed reads)
+Trimmomatic
+## Rna reads Mapping
+BWA and sorting with samtools
+## Reads counting
+Htseq
+## Differential Expression
+Dseq
