@@ -5,7 +5,7 @@ REPOSITORY FOR THE COURSE GENOME ANALYSIS (1MB462)2019.
 
 **Aim of the Project.**
 
-The basic aim of the Project is to carry out the research on paper  Zhang et al ( https://www.ncbi.nlm.nih.gov/pubmed/29162049) and reproduce the results.
+The basic aim of the Project is to carry out the research on paper  Zhang et al ( https://www.ncbi.nlm.nih.gov/pubmed/29162049) and reproduce the results of bioinformatics part of paper.
 
 what answers the research aims to provide .
 
@@ -44,9 +44,10 @@ GENOME ASSEMBLY CORRECTION
 1. Pilon
 ### ASSEMBLY EVALUTION
 Quast
-Mummerplot
+Mummer-plot
 ### ANNOTATION
 Prokka
 ### SYNTENY AND ALIGNMENT
 1. blast 
 1. Artemis/ACT
+
