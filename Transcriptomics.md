@@ -1,12 +1,12 @@
-Running quality control 
+## # Running quality control 
  It was run on a working node in commandline:
 
 module load bioinfo-tools
   module load FastQC
-  fastqc WGS_forward.fq.gz
-  fastqc WGS_reverse.fq.gz
+1. fastqc WGS_forward.fq.gz
+1.   fastqc WGS_reverse.fq.gz
 
-# Rna preprocessing (trimming and quality check)
+## # Rna preprocessing (trimming and quality check)
 Trimming of untrimmed Rna reads was performed by using Trimmomatic/0.36 and then quality was check up on trimmed reads by following commands.
 
 fastqc RNA-Seq_trim_paired_1.fg.gz
