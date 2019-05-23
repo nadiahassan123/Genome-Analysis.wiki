@@ -36,7 +36,7 @@ The basic flow of work is given as follows.
 
 ### TOOLS USED
 GENOME ASSEMBLY
-1. Celera(Canu) for long reads.
+1. Canu for long reads.
 1. Spades(for short and long reads)
 GENOME ASSEMBLY CORRECTION
 1. Bwa
