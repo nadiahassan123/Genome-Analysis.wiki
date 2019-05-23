@@ -10,7 +10,7 @@ The basic aim of the Project is to carry out the research on paper  Zhang et al 
 what answers the research aims to provide .
 
 1. Which genes mainly contribute to grow of bacteria E.faecium in human serum?
-1. In order develop novel anti-infectious treatment of E.faecium in blood stream what genes serves as target for?
+
 
 ## Methods and Techniques.
 
@@ -32,7 +32,7 @@ The basic flow of work is given as follows.
 1. Genome assembly of illumination reads together with Nanopore(Minion/Spades)
 1. Assembly Evaluation with Mummerplot.
 1. Plasmid identification.
-1. Annotation with EggNoGMap.
+
 
 ### TOOLS USED
 GENOME ASSEMBLY
