@@ -9,8 +9,8 @@ module load bioinfo-tools
 ## # Rna preprocessing (trimming and quality check)
 Trimming of untrimmed Rna reads was performed by using Trimmomatic/0.36 and then quality was check up on trimmed reads by following commands.
 
-fastqc RNA-Seq_trim_paired_1.fg.gz
-fastqc RNA-Seq_trim_paired_2.fg.gz
+1. fastqc RNA-Seq_trim_paired_1.fg.gz
+1. fastqc RNA-Seq_trim_paired_2.fg.gz
 
 ## RNA-seq reads mapping of each replicate into the genome
 The RNA-seq reads were mapped to the assembled genome with BWA and then sorted with samtools using 6 scripts (one for each replicate).
