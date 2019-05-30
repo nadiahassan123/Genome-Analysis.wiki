@@ -64,7 +64,7 @@ quast.py /home/nadia/efaecium-pacbio2/efaecium.contigs.fasta \
 -o //home/nadia/genome_analysis/data/DNA/PacBio_assembly_evaluation/Quast/ \
 -R /home/nadia/refrence_genome.fasta
 #
-![](images/matches_assembly_corrected_only_chromosomal.png alt)
+(images/matches_assembly_corrected_only_chromosomal.png alt)
 
 ##  assembly evaluation with Mummer
 The sbatch script mummerplot.sh was utilised for evaluating the assembly of PacBio reads. In the script the query sequence is only the chromosome. This graph was produced by the script.
