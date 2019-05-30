@@ -9,7 +9,8 @@ The basic aim of the Project is to carry out the research on paper  Zhang et al 
 
 what answers the research aims to provide .
 
-1. Which genes mainly contribute to grow of bacteria E.faecium in human serum?
+1. * Which genes mainly contribute to the growth of bacteria E.faecium in human serum?
+1. * which genes are identified as antibiotic resistant?
 
 
 ## Methods and Techniques.
@@ -29,9 +30,10 @@ The basic flow of work is given as follows.
 1. Expression Analysis
 
 ### # EXTRA ANALYSIS 
-1. Genome assembly of illumination reads together with Nanopore(Minion/Spades)
-1. Assembly Evaluation with Mummerplot.
-1. Plasmid identification.
+1.  Genome assembly of illumination reads together with Nanopore(Minion/Spades)
+1.  Assembly Evaluation with Mummerplot.
+1.  Plasmid identification.
+1.  Antibiotic resistant gene identification
 
 
 ### TOOLS USED
@@ -59,4 +61,10 @@ BWA and sorting with samtools
 ## Reads counting
 Htseq
 ## Differential Expression
-Dseq
+Dseq2
+## Plasmid finder for identification of plasmids
+## Res_finder for antibiotic resistant gene finding
+
+## Project Plan
+I followed the following project plan in order to execute the work flow.
+https://github.com/nadiahassan123/Genome-Analysis/blob/master/project_plan.png
