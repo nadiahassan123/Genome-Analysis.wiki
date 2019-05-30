@@ -63,10 +63,14 @@ The sbatch script https://github.com/nadiahassan123/Genome-Analysis/blob/master/
 
 ## Functional and structural annotation
 The functional and structural annotation were performed first with Prokka/1.12 and then with eggNOG-mapper. In eggNOG-mapper the bacteria were chosen to be prioritised both in HMM database and in Taxonomic Scope and the default values in prioritising coverage were used. The fasta input file to eggNOG-mapper was one of the output files from Prokka.
+https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/Annotation/prokka.sh
 
 
 ## Alignment and Synteny of E.faecium
-Alignment was performed by aligning the corrected assembly in Blastn and then by extracting the closely related genome from the results of alignment and then Synteny was performed by using the closely related genome against reference genome in Artemis. 
+Alignment was performed by aligning the corrected assembly in Blast and then by extracting the closely related genome from the results of alignment and then Synteny was performed by using the closely related genome against reference genome in Artemis.
+    formatdb -i efaecium_assemble_genome_chromosome.fasta -p F
+    blastall -i Enterococcus_casseliflavus_ec20.fasta -d pilon.fasta -o alignment_e
+    blastall -i Enterococcus_faecalis_V583_ref_genome.fna -d pilon.fasta -o align 
 ###
 ![synteny](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/act.png)
 ###
