@@ -16,39 +16,26 @@ RNA-Seq_Serum_replicate_1_forward.fastq.gz ,RNA-Seq_Serum_replicate_1_reverse.fa
  ## Genome Assembly for PacBio data by using Canu.
  first of all assembly of long pacbio reads will be done by using canu.
 
-canu -p efaecium -d efaecium-pacbio  genomeSize=2.7m -pacbio-raw
-/home/nadia/genome_analysis/data/DNA/PacBio/*.fastq.gz
+https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/Genome%20assembly/Genome_assembly_Pacbio.sh
 
 ## Genome Assembly for Illumina and Nanopore by using Spades.
 following bacth script was run in order to perform genome assembly for illumina and Nanopore assembly.
-
- spades.py /
-    -1 /home/nadia/genome_analysis/data/DNA/Illumina/E745-1.L500_SZAXPI015146-56_1_clean.fq.gz \
-    -2 /home/nadia/genome_analysis/data/DNA/SZAXPI015146-56_2_clean.fq.gz \
-    --nanopore /home/nadia/genome_analysis/data/DNA/NanoPore/E745_all.fasta.gz \
-    -o /home/nadia/genome_analysis/analyses/-k 21,31,41,51,61,71,81 \
+https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/Genome%20assembly/genome_assembly_illuminananopore_spades
+    
 
 ## Assembly Correction.
 Following steps were done in order to correct the genome assembly for Pacbio reads.
 BWA
 
-bwa index -p pacbio_index /home/nadia/efaecium-pacbio2/efaecium.contigs.fasta
-bwa mem pacbio_index \
-/home/nadia/genome_analysis/data/DNA/Illumina/WGS_forward.fq \
-/home/nadia/genome_analysis/data/DNA/Illumina/WGS_reverse.fq \
-> aln-pe.sam
+https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/assembly%20correction/bwa_assembly_correction.sh
 
 Sorting and Conversion to Bam, samtools
 
-samtools sort -T tmp -o aln-pb.sorted.bam aln-pb.bam
-samtools view -bt ref.fa.fai aln-pe.sam > aln-pb.bam
-samtools index aln-pb.sorted.bam
+https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/assembly%20correction/samtools_aln_index.sh
 
 Re-assembly Pilon
 
-java -Xmx16G -jar /sw/apps/bioinfo/Pilon/1.22/rackham/pilon-1.22.jar \
---genome /home/nadia/efaecium-pacbio2/efaecium.contigs.fasta \
---bam /home/nadia/aln-pb.sorted.bam
+https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/assembly%20correction/pilon_corrected_pb_il_assembly.sh
 
 > 
 ***
@@ -60,11 +47,9 @@ java -Xmx16G -jar /sw/apps/bioinfo/Pilon/1.22/rackham/pilon-1.22.jar \
 Running the corrected genome assembly on Quast with following script showed the better assembly.
 
 
-quast.py /home/nadia/efaecium-pacbio2/efaecium.contigs.fasta \
--o //home/nadia/genome_analysis/data/DNA/PacBio_assembly_evaluation/Quast/ \
--R /home/nadia/refrence_genome.fasta
+https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/assembly%20evaluation/quast_PacBio_corrected_Illumina.sh
 ##  assembly evaluation with Mummer
-The sbatch script mummerplot.sh was utilised for evaluating the assembly of PacBio reads. In the script the query sequence is only the chromosome. This graph was produced by the script.
+The sbatch script https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/assembly%20evaluation/mummerplot_corrected_assembly_all.sh was utilised for evaluating the assembly of PacBio reads. In the script the query sequence is only the chromosome. This graph was produced by the script.
 ###
 ![corrected](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/matches_assembly_corrected_only_chromosomal.png)
 ###
