@@ -63,17 +63,22 @@ Running the corrected genome assembly on Quast with following script showed the 
 quast.py /home/nadia/efaecium-pacbio2/efaecium.contigs.fasta \
 -o //home/nadia/genome_analysis/data/DNA/PacBio_assembly_evaluation/Quast/ \
 -R /home/nadia/refrence_genome.fasta
-#
-(images/matches_assembly_corrected_only_chromosomal.png alt)
-
 ##  assembly evaluation with Mummer
 The sbatch script mummerplot.sh was utilised for evaluating the assembly of PacBio reads. In the script the query sequence is only the chromosome. This graph was produced by the script.
-https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/matches_assembly_corrected_only_chromosomal.png
+###
+![corrected](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/matches_assembly_corrected_only_chromosomal.png)
+###
 
 
 
 ## Functional and structural annotation
 The functional and structural annotation were performed first with Prokka/1.12 and then with eggNOG-mapper. In eggNOG-mapper the bacteria were chosen to be prioritised both in HMM database and in Taxonomic Scope and the default values in prioritising coverage were used. The fasta input file to eggNOG-mapper was one of the output files from Prokka.
+###
+![prokka](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/q2.png)
+###
 
 ## Alignment and Synteny of E.faecium
 Alignment was performed by aligning the corrected assembly in Blastn and then by extracting the closely related genome from the results of alignment and then Synteny was performed by using the closely related genome against reference genome in Artemis. 
+###
+![synteny](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/act.png)
+###
