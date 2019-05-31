@@ -74,4 +74,6 @@ Dseq2
 
 ## Project Plan
 I followed the following project plan in order to execute the work flow.
-https://github.com/nadiahassan123/Genome-Analysis/blob/master/project_plan.png
+###
+![plan](https://github.com/nadiahassan123/Genome-Analysis/blob/master/project_plan.png)
+###
