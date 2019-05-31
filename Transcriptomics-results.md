@@ -15,13 +15,18 @@ Trimming of untrimmed Rna reads was performed by using Trimmomatic/0.36 and then
 
 ## RNA-seq reads mapping of each replicate into the genome
 The RNA-seq reads were mapped to the assembled genome with BWA and then sorted with samtools using 6 scripts (one for each replicate).
-https://github.com/nadiahassan123/Genome-Analysis/tree/master/code/transcriptomics/RNA%20Mapping
+###
+[bwa_rna_seq_BH_replicate1](https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/transcriptomics/RNA%20Mapping/bwa_rna_seq_BH_replicate1)
+###
+[bwa_rna_seq_serum_replicate1](https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/transcriptomics/RNA%20Mapping/bwa_rna_seq_serum_replicate1)
+###
 
 ## RNA-seq replicates reads listing by genes
 The RNA-seq replicates from both BHI and Human Serum were listed by genes with htseq 0.9.1. This resulted in following reads counts file.
-
 ###
-[bwa_rna_seq_reads_mapping_Htseq copy.sh](https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/transcriptomics/Readcounting_htseq/bwa_rna_seq_reads_mapping_Htseq%20copy.sh)
+ [counts.file](https://github.com/nadiahassan123/Genome-Analysis/blob/master/Analysis/Rna_seq/counts.file)
+
+
 ###
 [bwa_rna_seq_reads_mapping_Htseq.sh](https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/transcriptomics/Readcounting_htseq/bwa_rna_seq_reads_mapping_Htseq.sh)
 ###
