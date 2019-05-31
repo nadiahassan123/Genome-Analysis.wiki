@@ -80,8 +80,8 @@ In addition Mummer and mummerplot script was run on the assembled chromosome
 ## Functional and structural annotation
 The functional and structural annotation were performed first with Prokka/1.12 and then with eggNOG-mapper. In eggNOG-mapper the bacteria were chosen to be prioritised both in HMM database and in Taxonomic Scope and the default values in prioritising coverage were used. The fasta input file to eggNOG-mapper was one of the output files from Prokka.
 https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/Annotation/prokka.sh
-
-
+![egg](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/Egg_nog.png)
+###
 ## Alignment and Synteny of E.faecium
 Alignment was performed by aligning the corrected assembly in Blast and then by extracting the closely related genome from the results of alignment and then Synteny was performed by using the closely related genome against reference genome in Artemis.
 ###
