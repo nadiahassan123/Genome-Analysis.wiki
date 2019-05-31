@@ -35,8 +35,7 @@ For the Visualization of final results DEseq2 permits the output display with st
 
 ## Plasmid Identification
 Following plasmids were identified by using Plasmid finder.
-###
-https://github.com/nadiahassan123/Genome-Analysis/blob/master/plasmid/results_tab.tsv
+
 ###
 ![plasmid](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/plasmid.png)
 ###
