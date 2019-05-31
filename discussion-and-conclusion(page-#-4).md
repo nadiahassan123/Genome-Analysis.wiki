@@ -7,7 +7,7 @@ Overall process through which the E.faecium showed survival and growth in blood 
 Tn-seq data analysis further can help to identify Genes involved in carbohydrate metabolism and nucleotide biosynthesis of E. faecium are essential for growth in human serum and contribute to the pathogenesis of this organism. These genes may serve as targets for the development of novel anti-infectives for the treatment of E. faecium bloodstream infections.
 
 
-References
+## References
 
 Zhang X, de Maat V, Guzmán Prieto AM, Prajsnar TK, Bayjanov JR, de Been M, Rogers MRC, Bonten MJM, Mesnage S, Willems RJL, van Schaik W (2017) RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum BMC Genomics. 2017 Nov 21;18(1):893. doi: 10.1186/s12864-017-4299-9.
 
