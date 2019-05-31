@@ -52,9 +52,8 @@ Re-assembly Pilon
 
 ## Assembly Evaluation By Quast.
 Running the corrected genome assembly on Quast with following script showed the better assembly.
-
-
-https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/assembly%20evaluation/quast_PacBio_corrected_Illumina.sh
+###
+[quast_PacBio_corrected_Illumina.sh](https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/assembly%20evaluation/quast_PacBio_corrected_Illumina.sh)
 ###
 ![Quast](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/q2.png)
 ###
@@ -62,7 +61,7 @@ https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/asse
 ###
 Figure . Quast analysis summary of with Illumina reads corrected PacBio assembly. We can see that the new corrected assembly is superior to the assembly produced by Canu.
 ##  assembly evaluation with Mummer
-The sbatch script https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/assembly%20evaluation/mummerplot_corrected_assembly_all.sh was utilised for evaluating the assembly of PacBio reads. In the script the query sequence is only the chromosome. This graph was produced by the script.
+The sbatch script https:[	mummerplot_corrected_assembly_only_chromosomal.sh	](https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/assembly%20evaluation/mummerplot_corrected_assembly_only_chromosomal.sh) was utilised for evaluating the assembly of PacBio reads. In the script the query sequence is only the chromosome. This graph was produced by the script.
 ###
 ![corrected](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/matches_assembly_corrected_only_chromosomal.png)
 ###
