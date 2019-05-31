@@ -54,8 +54,9 @@ Following plasmids were identified by using Plasmid finder.
 ![plasmid](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/plasmid.png)
 ###
 
-## Resistant gene identification
+## Antibiotic Resistance
 Following resistant genes are found to specific antibiotics
 ###
 ![genes](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/res.png)
-###
+##
+so it was concluded that  bacteria was Vancomycin resistance and the results are supporting the hypothesis.
