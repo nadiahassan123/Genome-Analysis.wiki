@@ -5,13 +5,16 @@
 module load bioinfo-tools
   module load FastQC
 1. fastqc WGS_forward.fq.gz
-1.   fastqc WGS_reverse.fq.gz
+1. fastqc WGS_reverse.fq.gz
 
 ## # Rna preprocessing (trimming and quality check)
 Trimming of untrimmed Rna reads was performed by using Trimmomatic/0.36 and then quality was check up on trimmed reads by following commands.
 
 1. fastqc RNA-Seq_trim_paired_1.fg.gz
 1. fastqc RNA-Seq_trim_paired_2.fg.gz
+###
+![quality](https://github.com/nadiahassan123/Genome-Analysis/blob/master/Analysis/Preprocessing%2BQuality%20Check/ERR1797969_pass_2(1).png)
+###
 
 ## RNA-seq reads mapping of each replicate into the genome
 The RNA-seq reads were mapped to the assembled genome with BWA and then sorted with samtools using 6 scripts (one for each replicate).
