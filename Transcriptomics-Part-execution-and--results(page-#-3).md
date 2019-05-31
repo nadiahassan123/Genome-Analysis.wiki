@@ -52,7 +52,7 @@ Following plasmids were identified by using Plasmid finder.
 ###
 
 ## Antibiotic Resistance
-Following resistant genes are found to specific antibiotics
+Following resistant genes are found to specific antibiotics by using Res-finder and the output is as follows.
 ###
 ![genes](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/res.png)
 ##
