@@ -18,6 +18,10 @@ RNA-Seq_Serum_replicate_1_forward.fastq.gz ,RNA-Seq_Serum_replicate_1_reverse.fa
 ###
 [Genome_assembly_Pacbio.sh](https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/Genome%20assembly/Genome_assembly_Pacbio.sh)
 ###
+The output produced is as follow.
+###
+![can](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/canu.png)![gc](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/canu_gc.png)![cumulative](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/canu_cumulative.png)
+###
 
 
 ## Genome Assembly for Illumina and Nanopore by using Spades.
@@ -25,8 +29,11 @@ following bacth script was run in order to perform genome assembly for illumina 
 ###
 [genome_assembly_illuminananopore_spades.sh](https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/Genome%20assembly/genome_assembly_illuminananopore_spades)
 ###
-    
-
+  output is as follows
+###
+![spades](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/spades.png)  ![nx](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/spade_nx.png)
+![gc](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/gc_spades.png)
+###
 ## Assembly Correction.
 Following steps were done in order to correct the genome assembly for Pacbio reads.
 BWA
