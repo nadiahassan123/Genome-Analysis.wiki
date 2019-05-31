@@ -25,7 +25,8 @@ https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/transcriptomi
 
 ## Rna-seq reads differential expression
 Differential expression analysis between the two conditions for bacteria: BHI and Human Serum was performed with a script utilising deseq2 R-package. Figure illustrates the 20 most differentially expressed genes (with their gene ID:s).
-https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/transcriptomics/Differential%20expression/deseq2.R
+###
+[deseq2.R](https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/transcriptomics/Differential%20expression/deseq2.R)
 ###
 the result showed the heat map of first 20 genes differential expression.
 ###
