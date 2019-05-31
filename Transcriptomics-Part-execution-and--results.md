@@ -15,7 +15,7 @@ Trimming of untrimmed Rna reads was performed by using Trimmomatic/0.36 and then
 ###
 ![quality](https://github.com/nadiahassan123/Genome-Analysis/blob/master/Analysis/Preprocessing%2BQuality%20Check/ERR1797969_pass_2(1).png)
 ###
-
+The quality produced after fastqc was much better then before.
 ## RNA-seq reads mapping of each replicate into the genome
 The RNA-seq reads were mapped to the assembled genome with BWA and then sorted with samtools using 6 scripts (one for each replicate).
 ###
@@ -23,7 +23,7 @@ The RNA-seq reads were mapped to the assembled genome with BWA and then sorted w
 ###
 [bwa_rna_seq_serum_replicate1](https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/transcriptomics/RNA%20Mapping/bwa_rna_seq_serum_replicate1)
 ###
-
+6 replicates were produced total 3 for each medium Seruma and BHI.
 ## RNA-seq replicates reads listing by genes
 The RNA-seq replicates from both BHI and Human Serum were listed by genes with htseq 0.9.1. This resulted in following reads counts file.
 ###
@@ -56,4 +56,4 @@ Following resistant genes are found to specific antibiotics
 ###
 ![genes](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/res.png)
 ##
-so it was concluded that  bacteria was Vancomycin resistance and the results are supporting the hypothesis.
+so it was concluded that  bacteria was Vancomycin resistance and the results are supporting the hypothesis concluded from Paper.
