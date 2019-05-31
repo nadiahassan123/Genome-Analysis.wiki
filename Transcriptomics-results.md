@@ -31,6 +31,7 @@ the result showed the heat map of first 20 genes differential expression.
 ###
 ![differential ](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/diff_exp_heatmap.png)
 ###
+For the Visualization of final results DEseq2 permits the output display with statistical significance of a gene(Love,2014). The visualisation of results in graph is  good as the statistics were mainly focussed on the different parameters and log count of reads. there is significance changed between both the mediums and the expressions of the genes.The log fold indicate that whether and if gene has any significance result in BHI or Serum medium.The another drug for bacterial treatment can give beneficial treatment (except the vancomycin ). The identified genes are significance here so further analysis is done in annotation to check the metabolic pathways by eggnog.
 
 ## Plasmid Identification
 Following plasmids were identified by using Plasmid finder.
