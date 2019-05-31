@@ -1,5 +1,11 @@
 
 REPOSITORY FOR THE COURSE GENOME ANALYSIS (1MB462)2019.
+## INTRODUCTION
+###
+![bacterium.](https://github.com/nadiahassan123/Genome-Analysis/blob/master/enterococcus-faecium.png)
+###
+Enterococci are gram-positive, facultative anaerobic bacteria. E. faecium cause a variety of intestinal infections, including endocarditis, UTI, prostatitis, intra-abdominal infection, cellulitis, and wound infection as well as concurrent bacteremia. Enterococci are part of the normal intestinal flora.
+Vancomycin has been used to treat these kind of disease but this drug later on showed the resistance against the disease. Clinical research has been done in order to investigate the reasons and factors for this resistance. 
 
 # Project Plan
 
