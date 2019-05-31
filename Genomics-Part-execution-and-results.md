@@ -22,7 +22,7 @@ The output produced is as follow.
 ###
 ![can](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/canu.png)![gc](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/canu_gc.png)![cumulative](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/canu_cumulative.png)
 ###
-
+As we see the contigs produced here are 8 in numbers while the paper had 10 .the difference maybe in different parameters.
 
 ## Genome Assembly for Illumina and Nanopore by using Spades.
 following bacth script was run in order to perform genome assembly for illumina and Nanopore assembly.
@@ -34,6 +34,7 @@ following bacth script was run in order to perform genome assembly for illumina 
 ![spades](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/spades.png)  ![nx](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/spade_nx.png)
 ![gc](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/gc_spades.png)
 ###
+the no of contigs produced here more then  40.so in my opinion I will proceed with canu as it has less no of contigs.
 ## Assembly Correction.
 Following steps were done in order to correct the genome assembly for Pacbio reads.
 BWA
@@ -44,7 +45,7 @@ Sorting and Conversion to Bam, samtools
 ###
 [samtools_aln_index.sh](https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/assembly%20correction/samtools_aln_index.sh)
 ###
-
+SAM stands for Sequence Alignment Map format and it is a tab-delimited text format that begins with a (optional) header section followed by alignment section. BAM files store the same data from a SAM file in a compressed binary representation.
 
 Re-assembly Pilon
 ###
