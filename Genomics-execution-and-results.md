@@ -53,11 +53,13 @@ https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/asse
 ###
 ![quast1](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/qq.png)
 ###
+Figure . Quast analysis summary of with Illumina reads corrected PacBio assembly. We can see that the new corrected assembly is superior to the assembly produced by Canu.
 ##  assembly evaluation with Mummer
 The sbatch script https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/assembly%20evaluation/mummerplot_corrected_assembly_all.sh was utilised for evaluating the assembly of PacBio reads. In the script the query sequence is only the chromosome. This graph was produced by the script.
 ###
 ![corrected](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/matches_assembly_corrected_only_chromosomal.png)
 ###
+In addition Mummer and mummerplot script was run on the assembled chromosome
 
 
 
@@ -75,3 +77,4 @@ Alignment was performed by aligning the corrected assembly in Blast and then by 
 ###
 ![synteny](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/act.png)
 ###
+The red regions represent areas of similarity between the genomes where the sequences are present in the same orientation. The blue regions are representative of inversions between the sequences.
