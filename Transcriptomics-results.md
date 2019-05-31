@@ -42,4 +42,6 @@ Following plasmids were identified by using Plasmid finder.
 
 ## Resistant gene identification
 Following resistant genes are found to specific antibiotics
-https://github.com/nadiahassan123/Genome-Analysis/blob/master/resistant%20gene/resistence.pdf
+###
+![genes](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/res.png)
+###
