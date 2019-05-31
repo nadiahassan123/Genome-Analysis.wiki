@@ -29,8 +29,7 @@ The RNA-seq replicates from both BHI and Human Serum were listed by genes with h
 ###
 [bwa_rna_seq_reads_mapping_Htseq.sh](https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/transcriptomics/Readcounting_htseq/bwa_rna_seq_reads_mapping_Htseq.sh)
 ###
-
- [counts.file](https://github.com/nadiahassan123/Genome-Analysis/blob/master/Analysis/Rna_seq/counts.file
+The output is [counts.file](https://github.com/nadiahassan123/Genome-Analysis/blob/master/Analysis/Rna_seq/counts.file)
 ###
 
 ## Rna-seq reads differential expression
