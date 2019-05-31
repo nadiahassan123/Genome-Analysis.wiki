@@ -1,6 +1,5 @@
 
 # REPORT.
-# 19/4/2019
 
 ## SOFT LINKS
 soft symbolic links were made to carry out the genome assembly for pacbio reads
