@@ -20,6 +20,9 @@ https://github.com/nadiahassan123/Genome-Analysis/tree/master/code/transcriptomi
 ## RNA-seq replicates reads listing by genes
 The RNA-seq replicates from both BHI and Human Serum were listed by genes with htseq 0.9.1. This resulted in following reads counts file.
 https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/transcriptomics/Readcounting_htseq/bwa_rna_seq_reads_mapping_Htseq%20copy.sh
+###
+[bwa_rna_seq_reads_mapping_Htseq copy.sh](https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/transcriptomics/Readcounting_htseq/bwa_rna_seq_reads_mapping_Htseq%20copy.sh)
+###
 
 
 
