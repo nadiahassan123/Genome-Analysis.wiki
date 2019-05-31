@@ -27,14 +27,11 @@ The RNA-seq reads were mapped to the assembled genome with BWA and then sorted w
 ## RNA-seq replicates reads listing by genes
 The RNA-seq replicates from both BHI and Human Serum were listed by genes with htseq 0.9.1. This resulted in following reads counts file.
 ###
- [counts.file](https://github.com/nadiahassan123/Genome-Analysis/blob/master/Analysis/Rna_seq/counts.file)
-
-
-###
 [bwa_rna_seq_reads_mapping_Htseq.sh](https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/transcriptomics/Readcounting_htseq/bwa_rna_seq_reads_mapping_Htseq.sh)
 ###
 
-
+ [counts.file](https://github.com/nadiahassan123/Genome-Analysis/blob/master/Analysis/Rna_seq/counts.file
+###
 
 ## Rna-seq reads differential expression
 Differential expression analysis between the two conditions for bacteria: BHI and Human Serum was performed with a script utilising deseq2 R-package. Figure illustrates the 20 most differentially expressed genes (with their gene ID:s).
@@ -45,7 +42,7 @@ the result showed the heat map of first 20 genes differential expression.
 ###
 ![differential ](https://github.com/nadiahassan123/Genome-Analysis/blob/master/images/diff_exp_heatmap.png)
 ###
-For the Visualization of final results DEseq2 permits the output display with statistical significance of a gene(Love,2014). The visualisation of results in graph is  good as the statistics were mainly focussed on the different parameters and log count of reads. there is significance changed between both the mediums and the expressions of the genes.The log fold indicate that whether and if gene has any significance result in BHI or Serum medium.The another drug for bacterial treatment can give beneficial treatment (except the vancomycin ). The identified genes are significance here so further analysis is done in annotation to check the metabolic pathways by eggnog.
+For the Visualization of final results DEseq2 permits the output display with statistical significance of a gene. The visualization of results in graph is  good as the statistics were mainly focussed on the different parameters and log count of reads.there is significance changed between both the mediums and the expressions of the genes.The log fold indicate that whether and if gene has any significance result in BHI or Serum medium.The another drug for bacterial treatment can give beneficial treatment (except the vancomycin ).The identified genes are significance here so further analysis is done in annotation to check the metabolic pathways by eggnog.
 
 ## Plasmid Identification
 Following plasmids were identified by using Plasmid finder.
