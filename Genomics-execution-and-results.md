@@ -15,27 +15,34 @@ RNA-Seq_Serum_replicate_1_forward.fastq.gz ,RNA-Seq_Serum_replicate_1_reverse.fa
 
  ## Genome Assembly for PacBio data by using Canu.
  first of all assembly of long pacbio reads will be done by using canu.
+###
+[Genome_assembly_Pacbio.sh](https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/Genome%20assembly/Genome_assembly_Pacbio.sh)
+###
 
-https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/Genome%20assembly/Genome_assembly_Pacbio.sh
 
 ## Genome Assembly for Illumina and Nanopore by using Spades.
 following bacth script was run in order to perform genome assembly for illumina and Nanopore assembly.
-https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/Genome%20assembly/genome_assembly_illuminananopore_spades
+###
+[genome_assembly_illuminananopore_spades.sh](https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/Genome%20assembly/genome_assembly_illuminananopore_spades)
+###
     
 
 ## Assembly Correction.
 Following steps were done in order to correct the genome assembly for Pacbio reads.
 BWA
-
-https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/assembly%20correction/bwa_assembly_correction.sh
-
+###
+[bwa_assembly_correction.sh](https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/assembly%20correction/bwa_assembly_correction.sh)
+###
 Sorting and Conversion to Bam, samtools
+###
+[samtools_aln_index.sh](https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/assembly%20correction/samtools_aln_index.sh)
+###
 
-https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/assembly%20correction/samtools_aln_index.sh
 
 Re-assembly Pilon
-
-https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/assembly%20correction/pilon_corrected_pb_il_assembly.sh
+###
+[pilon_corrected_pb_il_assembly.sh](https://github.com/nadiahassan123/Genome-Analysis/blob/master/code/Genomics/assembly%20correction/pilon_corrected_pb_il_assembly.sh)
+###
 
 > 
 ***
